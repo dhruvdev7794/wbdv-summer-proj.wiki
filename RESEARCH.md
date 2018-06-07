@@ -6,7 +6,7 @@ The three project ideas:
 3. Quick Web Portfolio
 
 ## Interactive Prototype Presentation
-### Problem statement**
+#### Problem statement**
 Text
 ### Target audience
 Text
