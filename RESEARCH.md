@@ -6,13 +6,13 @@ The three project ideas:
 3. Quick Web Portfolio
 
 ## Interactive Prototype Presentation
-**Problem statement**
+### Problem statement**
 Text
 ### Target audience
 Text
-###Solution proposal
+### Solution proposal
 Text
-###Data source(s)
+### Data source(s)
 Import images from Dropbox
 Import images from other places
 Upload image using google image src
