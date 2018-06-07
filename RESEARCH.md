@@ -7,8 +7,8 @@ The three project ideas:
 
 ## Interactive Prototype Presentation
 **Problem statement**
-
-###Target audience
+Text
+### Target audience
 Text
 ###Solution proposal
 Text
