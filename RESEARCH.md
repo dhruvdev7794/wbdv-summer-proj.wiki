@@ -29,7 +29,7 @@ Import images from Dropbox
 Import images from other places
 Upload image using google image src
 
-## 3. Interactive Prototype Presentation
+## 3. Quick Web Portfolio
 ### Problem statement
 Text
 ### Target audience
@@ -37,6 +37,4 @@ Text
 ### Solution proposal
 Text
 ### Data source(s)
-Import images from Dropbox
-Import images from other places
-Upload image using google image src
+Import data from LinkedIN
