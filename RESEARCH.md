@@ -5,7 +5,7 @@ The three project ideas:
 2. Car rental application
 3. Quick Web Portfolio
 
-## Interactive Prototype Presentation
+## 1. Interactive Prototype Presentation
 ### Problem statement
 Text
 ### Target audience
@@ -17,7 +17,7 @@ Import images from Dropbox
 Import images from other places
 Upload image using google image src
 
-## Interactive Prototype Presentation
+## 2. Interactive Prototype Presentation
 ### Problem statement
 Text
 ### Target audience
@@ -29,7 +29,7 @@ Import images from Dropbox
 Import images from other places
 Upload image using google image src
 
-## Interactive Prototype Presentation
+## 3. Interactive Prototype Presentation
 ### Problem statement
 Text
 ### Target audience
