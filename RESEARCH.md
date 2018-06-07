@@ -3,8 +3,10 @@ The three project ideas:
 
 1. Interactive Prototype Presentation
 2. Car rental application
-3. Something else
+3. Quick Web Portfolio
 
 ## Interactive Prototype Presentation
-
-Description here
+** Problem statement **
+Import images from Dropbox
+Import images from other places
+Upload image using google image src
