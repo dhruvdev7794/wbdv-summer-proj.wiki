@@ -8,9 +8,9 @@ The three project ideas:
 ## Interactive Prototype Presentation
 **Problem statement**
 
-###Target audience**
-**Solution proposal**
-**Data source(s)**
+###Target audience
+###Solution proposal
+###Data source(s)
 Import images from Dropbox
 Import images from other places
 Upload image using google image src
