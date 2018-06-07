@@ -9,7 +9,9 @@ The three project ideas:
 **Problem statement**
 
 ###Target audience
+Text
 ###Solution proposal
+Text
 ###Data source(s)
 Import images from Dropbox
 Import images from other places
