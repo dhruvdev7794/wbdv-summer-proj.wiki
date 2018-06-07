@@ -1,5 +1,4 @@
 # Project Topics
 The three project ideas:
 
-⋅⋅* Interactive Prototype Presentation
-⋅⋅* Unordered sub-list
+1. Interactive Prototype Presentation
