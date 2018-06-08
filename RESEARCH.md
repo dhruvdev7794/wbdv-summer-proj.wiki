@@ -16,19 +16,8 @@ With the combination of wireframes and hotlinks, we shall build a tool which wor
 We will be focussing on uploading images initially and then later extend to other formats.
 ### Data source(s)
 Import images from Dropbox and Google Drive
-## 2. Interactive Prototype Presentation
-### Problem statement
-Text
-### Target audience
-Text
-### Solution proposal
-Text
-### Data source(s)
-Import images from Dropbox
-Import images from other places
-Upload image using google image src
 
-## 3. Quick Web Portfolio
+## 2. Quick Web Portfolio
 ### Problem statement
 People trying to find jobs or who want to have an online presence are limited to a few social networking sites. The other alternative is to pay some developer a large amount of money to develop and maintain their website. There is no alternative for people who want a quick and easy way to have an online presence specially curated to their needs.
 ### Target audience
