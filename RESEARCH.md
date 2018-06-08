@@ -15,12 +15,7 @@ People develop several web application and mobile applications and technology ar
 With the combination of wireframes and hotlinks, we shall build a tool which works like a presentation. On clicking a specific hotlink, a specific slide will be displayed. This way, people can explain how the application will work roughly using wireframes.
 We will be focussing on uploading images initially and then later extend to other formats.
 ### Data source(s)
-Import images from Dropbox
-
-Import images from other places
-
-Upload image using google image src
-
+Import images from Dropbox and Google Drive
 ## 2. Interactive Prototype Presentation
 ### Problem statement
 Text
