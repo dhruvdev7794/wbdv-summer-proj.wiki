@@ -1,1 +1,3 @@
-Team Member - Dhruv Sharma
+Team Member :
+Dhruv Sharma
+Jessica Gonzalez
