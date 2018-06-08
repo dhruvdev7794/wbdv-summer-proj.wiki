@@ -2,8 +2,7 @@
 The three project ideas:
 
 1. Interactive Prototype Presentation
-2. Car rental application
-3. Quick Web Portfolio
+2. Quick Web Portfolio
 
 ## 1. Interactive Prototype Presentation
 ### Problem statement
