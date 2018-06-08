@@ -16,7 +16,9 @@ With the combination of wireframes and hotlinks, we shall build a tool which wor
 We will be focussing on uploading images initially and then later extend to other formats.
 ### Data source(s)
 Import images from Dropbox
+
 Import images from other places
+
 Upload image using google image src
 
 ## 2. Interactive Prototype Presentation
