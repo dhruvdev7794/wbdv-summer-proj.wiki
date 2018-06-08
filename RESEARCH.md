@@ -38,4 +38,4 @@ People trying to find jobs or who want to have an online presence are limited to
 A web application that helps users create a website but it can have many modules. A person will be able to add modules to a screen and will also be able to move the modules around. The person can add HTML, Images, Text, and Tables initially.
 Later if we get time, the user will be able to program its module to display data (in JSON format) from a server into a format that he/she desires. 
 ### Data source(s)
-Import data from LinkedIn
+Import data from LinkedIn or Facebook or Twitter.
