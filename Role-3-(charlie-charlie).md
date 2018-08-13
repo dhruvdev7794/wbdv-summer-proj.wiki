@@ -3,4 +3,4 @@ While logged in as charlie, use the application to create representative data, e
 
 
 
-Charlie in a Reader. A reader is a type of user that does not have a profile. As a reader, Charlie is able to visit different projects, view content, and add comments. Charlie is not allowed to add content to any given project.
+Charlie in a Reader. A reader is a type of user that does not have a profile. As a reader, Charlie is able to visit different projects, view content, and add comments. Charlie is not allowed to add or edit content on any given project.
