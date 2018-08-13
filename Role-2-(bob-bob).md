@@ -8,5 +8,4 @@ Bob is a Contributor. A Contributor is a user that has a profile that holds info
 
 As a Contributor Bob would be able to add, edit, and delete images of the project that he is a part of. He would also be able to add comments in order to provide feedback. 
 
-A comment is a string of text with a rating scale. The rating scale is made up of the following choices: Excellent,Good,Average, and Bad.Bob can also review and update his original comment given to a particular project.
-
+A comment is a string of text with a rating scale. The rating scale is made up of the following choices: Excellent,Good,Average, and Bad. Bob can also review and update his original comment given to a particular project. While he is able to add and review comments made by him he is also able to see all comments made by other users.
