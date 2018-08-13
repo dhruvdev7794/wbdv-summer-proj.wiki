@@ -1,1 +1,3 @@
 Use Case 3 - Provide URL to GitHub Wiki with DETAILED Instructions to test a user views details of a particular domain object listed in the search results, e.g., clicking on a particular movie displays more details of the movie, clicking on a particular restaurant displays more details for that restaurant, etc.
+
+Clicking on a particular project displays information about that given project in a form of an image. It also displays the comments.
