@@ -1,1 +1,2 @@
-Contributor
+Project User ROLE 2: bob/bob (username/password) *
+While logged in as bob, use the application to create representative data, e.g., review several movies, follow several users, etc. In a wiki page in your GitHub repository, describe IN DETAIL what should the grader expect to see and do if they login as this user. Provide a link to the wiki page here
