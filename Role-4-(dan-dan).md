@@ -2,7 +2,7 @@ While logged in as dan, use the application to create representative data, e.g.,
 
 
 
-Dan in a Reader. A reader is a type of user that does not have a profile. As a reader Dan is able to visit different projects, view content, and add comments. Dan is not allowed to add content to the project.
+
 
 
 
