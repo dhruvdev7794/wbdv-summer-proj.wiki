@@ -5,9 +5,9 @@ While logged in as alice, use the application to create representative data, e.g
 
 Alice in a Owner. An Owner has a profile with information such as name, username, first name, last name, password, dob, and email. When Alice logs in using her username and password she would be able to view and update her profile information.
 
-An owner in this case is a user that is also the creator of the project. As an owner Bob is able to add, delete and edit images. He is also able to add comments to where he is able to respond to feedback given by peers.
+An owner in this case is a user that is also the creator of the project. As an owner Alice is able to add, delete and edit images. She is also able to add comments where she is able to respond to feedback given by peers.
 
-The owner has the ability of adding and deleting users known as contributors. This means the contributors role would be changed to reader. Although Bob is able to create projects he also has the ability to delete the entire existing project. In doing so all content related to that project will be deleted permanently.
+The owner has the ability of adding and deleting users known as contributors. This means the contributors role would be changed to reader. Although Alice is able to create projects she also has the ability to delete the entire existing project. In doing so all content related to that project will be deleted permanently.
 
 
 
