@@ -9,3 +9,6 @@ As an owner of a project, Alice is also the creator of the project where for her
 
 Being an owner also comes with the ability of adding and deleting users known as contributors. While Alice is able to create projects, add and delete contributors, she also has the ability to delete the entire project. In doing so all content will be deleted permanently. 
 
+
+
+
