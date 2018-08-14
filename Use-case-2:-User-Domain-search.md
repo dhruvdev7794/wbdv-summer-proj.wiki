@@ -1,5 +1,4 @@
-Use Case 2 - Provide URL to GitHub Wiki with DETAILED Instructions to test a user searches for list of domain objects that match a criteria, e.g., search for movies with a title, search for events around boston, search for restaurants near me, etc. *
+Functionality: User can add many projects among all the projects in the organization.
 
-
-An Owner of a project can find the list of users that are contributing to the project. As well as find the list of images associated with the project. 
-
+1. Once logged in, the user can search for projects by going to /projects.
+2. The user should see an input field and two drop downs right above the list of user's projects. The first drop down has a list of all projects that a user can add and view. The list is filtered according to the text we enter in the input field. Enter values to see the filtered drop-down
