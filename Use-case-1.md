@@ -1,4 +1,9 @@
-Use Case 1 - Provide URL to GitHub Wiki with DETAILED Instructions to test a user related to another user, e.g., a fan follows their favorite cricket player, a manager gives an employee a raise, an airbnb guest leaves a message for their host, etc. *
+Functionality 1: A user can view which user commented on their photo
+
+How to test it: You need at least two users to register on the same project. Here we assume the two users to be 'user1' and 'user2'
+
+How to observe: When you add comments when signed in as user1, and then go to the same project as user2 and view the comments, you see the comments made by user1 on the same image.
 
 
-A reader, owner, and contributor can leave comments on a given project. A comment comes in a form of string of text followed by a rating scale from Excellent, Good, Average and Bad.
+Functionality 2: A user can follow another user
+How to test it: When we go to profile, we see a list of users, and can follow users by selecting users from the drop-down.
