@@ -1,3 +1,4 @@
-Use Case 3 - Provide URL to GitHub Wiki with DETAILED Instructions to test a user views details of a particular domain object listed in the search results, e.g., clicking on a particular movie displays more details of the movie, clicking on a particular restaurant displays more details for that restaurant, etc.
+Functionality: A Project can have many images and an image can have many comments.
 
-Clicking on a particular project displays information about that given project in a form of an image. It also displays the comments.
+1. Once logged-in, the user can see all their projects by going to /projects.
+2. By clicking on one of the projects, its images can be seen and by clicking on the images, we can edit images and see its comments.
