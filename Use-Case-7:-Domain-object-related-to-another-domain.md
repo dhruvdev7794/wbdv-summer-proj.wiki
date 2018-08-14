@@ -1,3 +1,5 @@
-Use Case 7 - Provide URL to GitHub Wiki with DETAILED Instructions to test a domain object related to another domain object, e.g., add a song to a playlist, an order that contains several products, a recipe that contains several ingredients, etc. *
+Functionality: A project can have many images.
+1. Once logged in, if we go to /projects, we can see a list of projects of the particular user.
+2. If we click on a project, you can see the images for the particular project. Depending on the kind of user, you may be able to add images too. We can add images from Google Drive or upload from our PC.
 
-A contributor or owner can add an image to the project.
+Similarly, an image can have many comments.
