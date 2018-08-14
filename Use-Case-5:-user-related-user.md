@@ -1,1 +1,5 @@
-Use Case 5 - Provide URL to GitHub Wiki with DETAILED Instructions to test a user views all other users related to the user, e.g., a fan sees all their favorite football (soccer) players in their profile page, a social network user sees all other users they are following and sees users that are following them, etc.of the domain object that merges remote data from API with local data in local database. *
+Functionality: A user can view which user commented on their photo
+
+How to test it: You need at least two users to register on the same project. Here we assume the two users to be 'user1' and 'user2'
+
+How to observe: When you add comments when signed in as user1, and then go to the same project as user2 and view the comments, you see the comments made by user1 on the same image.
